@@ -1,43 +1,37 @@
-# Airbnb NYC Listings Analysis
+# Airbnb NYC Listings Analysis (SQL + Excel)
 
-## Overview:
-This project analyzes Airbnb listings in New York City to examine pricing patterns and host activity. The dashboard was built on excel and can be used to provide insights for hosts as well as users of the Airbnb platform.
+An Excel dashboard of New York City Airbnb listings, with the data cleaned in SQL. Manhattan leads in listings and revenue, entire homes and apartments bring in most of the revenue, and 10 to 15 hosts own a large share of all listings.
 
-## Business Objective
+![Dashboard preview](Dashboard/dashboard_screenshot.png)
 
-To identify key trends in Airbnb rentals across New York City, including revenue by neighbourhood group, top hosts by listings, and average prices by room type.  
+## Key insights
 
-## Dataset
-- **Source:** [Airbnb NYC Listings Dataset](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data)  
-- **Key Fields:** Include neighbourhood group, room type, reviews per month, price, availability 365, revenue
+- **Neighbourhoods:** Manhattan has the most listings and revenue. Staten Island and the Bronx have the fewest of both.
+- **Room types:** entire homes and apartments account for most of the revenue, and hotel rooms the least.
+- **Hosts:** listings are concentrated, with 10 to 15 hosts holding the bulk of them.
 
+## What's in the dashboard
 
-## Download dashboard
+- Bar charts of the top 10 hosts by listings, revenue by neighbourhood group, average price by room type and neighbourhood group, average price by neighbourhood group, and average reviews per month by room type
+- A room type slicer (entire home, hotel room, private room, shared room)
+- Supporting pivot tables (hidden by default, and can be unhidden)
 
-[Download the Airbnb listings analysis dashboard (.xlsx)](https://drive.google.com/uc?export=download&id=1Aty7fwDZFfmVbQrPipacP8jyXS0JEche)
+## Open it
 
-- The dashboard sheet will open by default but supporting pivot tables and data sheets are hidden for clarity, but can be unhidden
-  
-## Dashboard Preview
+[Download the Excel dashboard (.xlsx)](https://drive.google.com/uc?export=download&id=1Aty7fwDZFfmVbQrPipacP8jyXS0JEche). It opens on the dashboard sheet.
 
-![Dashboard Screenshot](Dashboard/dashboard_screenshot.png)
+## Files
 
+```
+SQL/
+  cleaning airbnb dataset.sql              Cleaning the raw listings
+  airbnb analysis queries.sql              Analysis queries
+  Exporting tables into excel queries.sql  Tables exported to Excel for the dashboard
+Dashboard/
+  dashboard_screenshot.png
+```
 
-## Key Insights
+## Data and tools
 
-- Neighborhood Trends: Manhattan dominates in listing count and revenue, while Staten Island and the Bronx provide the lowest values in terms of number of listings and revenue.
-- Room Type Patterns: Entire homes/apartments account for the majority of revenue, while hotel rooms account for the least total revenue.
-- Host patterns: There is a signficant imbalance in top hosts by listings, with 10-15 hosts accounting for the bulk of the number of listings.
-
-## Sections of the report
-- The report data contains a slicer so you can filter by room type: Entire home, hotel room, private room, and shared room.
-- The report is made up of 5 bar charts: Top 10 hosts by number of listings, Revenue by neighbourhood group, Average price by room type and neighbourhood group, Average price by room type and neighbourhood group, Average reviews per Month by room type, Average price of listing by neighbourhood group
-- A collection of pivot tables providing summary data on the dataset.
-  
- ## Skills used
-- Pivot tables
-- Dashboard Design using excel
-- Data cleaning in SQL and excel
-
-
-
+- **Data:** [New York City Airbnb Open Data](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data) on Kaggle (neighbourhood group, room type, price, reviews per month, availability, revenue)
+- **Tools:** SQL for cleaning and analysis, Excel for pivot tables and the dashboard
